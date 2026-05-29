@@ -1,0 +1,56 @@
+<h2>侧边栏折叠设计</h2>
+<p class="subtitle">每个项目可独立折叠，节约纵向空间</p>
+
+<div class="section">
+  <h3>当前（扁平列表）</h3>
+  <div class="mockup" style="width:220px;">
+    <div class="mockup-body" style="padding:8px;">
+      <div style="font-weight:bold;padding:6px 8px;background:#eef;border-radius:4px;">项目</div>
+      <div style="padding:6px 8px;border-bottom:1px solid #eee;">📁 全部</div>
+      <div style="padding:6px 8px;border-bottom:1px solid #eee;">📁 公司账号</div>
+      <div style="padding:6px 8px;border-bottom:1px solid #eee;">📁 个人账号</div>
+      <div style="padding:6px 8px;border-bottom:1px solid #eee;">📁 服务器配置</div>
+      <div style="padding:6px 8px;border-bottom:1px solid #eee;">📁 API密钥</div>
+      <div style="padding:6px 8px;border-bottom:1px solid #eee;">📁 数据库</div>
+      <div style="padding:6px 8px;border-bottom:1px solid #eee;">📁 第三方服务</div>
+      <div style="padding:6px 8px;">📁 社交媒体</div>
+    </div>
+  </div>
+  <p style="color:#888;font-size:0.85em;">项目一多就要滚动很久</p>
+</div>
+
+<div class="section">
+  <h3>改造后（可折叠列表）</h3>
+  <div class="mockup" style="width:220px;">
+    <div class="mockup-body" style="padding:8px;">
+      <div style="font-weight:bold;padding:6px 8px;background:#eef;border-radius:4px;">项目</div>
+      <div style="padding:3px 8px;border-bottom:1px solid #eee;">📁 全部</div>
+      
+      <div style="padding:3px 8px;border-bottom:1px solid #eee;">
+        <span style="display:inline-block;width:16px;cursor:pointer;">▼</span> 📁 公司账号
+      </div>
+      <div style="padding:3px 8px 3px 32px;border-bottom:1px solid #eee;font-size:0.85em;color:#888;">
+        ▼ 测试环境 (3条)
+      </div>
+      <div style="padding:3px 8px 3px 32px;font-size:0.85em;color:#888;">
+        ▼ 生产环境 (5条)
+      </div>
+      
+      <div style="padding:3px 8px;border-bottom:1px solid #eee;">
+        <span style="display:inline-block;width:16px;cursor:pointer;">▶</span> 📁 个人账号
+        <span style="float:right;font-size:0.8em;color:#999;">2条</span>
+      </div>
+      <div style="padding:3px 8px;border-bottom:1px solid #eee;">
+        <span style="display:inline-block;width:16px;cursor:pointer;">▶</span> 📁 服务器配置
+      </div>
+      <div style="padding:3px 8px;">
+        <span style="display:inline-block;width:16px;cursor:pointer;">▶</span> 📁 API密钥
+      </div>
+    </div>
+  </div>
+  <p style="color:#888;font-size:0.85em;">展开一个项目时看到测试/生产环境，点击可快速筛选</p>
+</div>
+
+<div class="section" style="background:#f8ffe8;padding:12px;border-radius:8px;">
+  <p>📌 问：展开项目时看到"测试环境 (3条)" / "生产环境 (5条)"，点击可筛选只显示对应环境的数据。还是说展开只显示项目名，环境切换全靠右侧的 tab？</p>
+</div>

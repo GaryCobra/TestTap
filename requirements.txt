@@ -1,0 +1,4 @@
+PyQt6==6.7.1
+pyinstaller==6.10.0
+pytest==8.3.4
+pytest-qt==4.4.0

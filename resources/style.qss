@@ -1,0 +1,240 @@
+/* ===== TestTap QSS - Notion 风格 ===== */
+
+QMainWindow#mainWindow {
+    background: #ffffff;
+}
+
+#sidebar {
+    background: white;
+    border-right: 1px solid #e8e8e8;
+}
+
+#sidebarHeader {
+    background: transparent;
+    border: none;
+    font-size: 11px;
+    font-weight: bold;
+    color: #999;
+    padding: 12px 16px 4px 16px;
+    text-align: left;
+}
+
+#projectList {
+    background: transparent;
+    border: none;
+    font-size: 13px;
+    padding: 4px 8px;
+    outline: none;
+}
+
+#projectList::item {
+    padding: 6px 12px;
+    border-radius: 4px;
+    margin: 1px 4px;
+}
+
+#projectList::item:selected {
+    background: #e8e8e8;
+    color: #333;
+}
+
+#projectList::item:hover:!selected {
+    background: #eee;
+}
+
+#addProjectButton {
+    background: transparent;
+    border: none;
+    color: #2d7ff9;
+    font-size: 12px;
+    padding: 8px 16px;
+    text-align: left;
+}
+
+#addProjectButton:hover {
+    background: #e8e8e8;
+}
+
+QLineEdit {
+    padding: 8px 12px;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    font-size: 13px;
+    background: #fafafa;
+}
+
+QLineEdit:focus {
+    border-color: #2d7ff9;
+    background: white;
+}
+
+QComboBox {
+    padding: 6px 12px;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    font-size: 13px;
+    background: #fafafa;
+    min-width: 100px;
+}
+
+QComboBox:focus {
+    border-color: #2d7ff9;
+}
+
+QComboBox::drop-down {
+    border: none;
+    width: 24px;
+}
+
+#primaryButton {
+    background: #2d7ff9;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+#primaryButton:hover {
+    background: #1a6fe8;
+}
+
+#secondaryButton {
+    background: #f0f0f0;
+    color: #555;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+#secondaryButton:hover {
+    background: #e0e0e0;
+}
+
+#linkButton {
+    background: transparent;
+    border: none;
+    color: #2d7ff9;
+    font-size: 12px;
+    padding: 4px 8px;
+}
+
+#entryCard {
+    background: white;
+    border: 1px solid #e8e8e8;
+    border-radius: 8px;
+    margin: 2px 0;
+}
+
+#entryCard:hover {
+    border-color: #d0d0d0;
+    background: #fafafa;
+}
+
+#cardIcon {
+    font-size: 18px;
+    min-width: 24px;
+}
+
+#cardKey {
+    font-size: 13px;
+    font-weight: 600;
+    color: #333;
+}
+
+#cardValue {
+    font-size: 13px;
+    color: #555;
+}
+
+#cardNotes {
+    font-size: 11px;
+    color: #999;
+}
+
+#groupHeader {
+    font-size: 12px;
+    font-weight: bold;
+    color: #666;
+    padding: 8px 4px 2px 4px;
+}
+
+#entryEditPanel {
+    background: #fafafa;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    margin: 8px 0;
+}
+
+#panelTitle {
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+}
+
+#closePanelButton {
+    background: transparent;
+    border: none;
+    color: #999;
+    font-size: 16px;
+    padding: 2px 6px;
+}
+
+#closePanelButton:hover {
+    color: #333;
+}
+
+#statusBar {
+    font-size: 12px;
+    color: #999;
+    padding: 4px 0;
+}
+
+#dialogTitle {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+#errorLabel {
+    color: #e74c3c;
+    font-size: 12px;
+}
+
+#strengthLabel {
+    font-size: 12px;
+    color: #999;
+}
+
+#cardScroll {
+    border: none;
+    background: transparent;
+}
+
+QToolTip {
+    background: #333;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 6px 10px;
+    font-size: 12px;
+}
+
+#maskToggle {
+    background: #f0f0f0;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 6px 14px;
+    font-size: 12px;
+    color: #666;
+    min-width: 90px;
+}
+
+#maskToggle:checked {
+    background: #e8f4e8;
+    border-color: #34a853;
+    color: #2d7f2d;
+}
