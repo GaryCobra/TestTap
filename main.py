@@ -7,6 +7,8 @@ from PyQt6.QtCore import Qt
 from app.database import DatabaseHelper
 from app.config import ConfigManager
 from app.hotkey import register, unregister
+from app.updater import Updater
+from app import version
 from ui.main_window import MainWindow, HotkeyEventFilter
 from ui.win32_tray import TrayIcon
 from ui.auth_dialog import AuthDialog
@@ -90,6 +92,17 @@ def main():
             unregister(int(window.winId()))
             QApplication.quit()
 
+        def on_check_update():
+            updater = Updater(window)
+            has_update, latest_sha = updater.check_update()
+            if has_update and latest_sha:
+                updater.perform_update(latest_sha)
+            else:
+                QMessageBox.information(
+                    window, "检查更新",
+                    f"已是最新版本。\n当前版本: {version.CURRENT_COMMIT[:8]}"
+                )
+
         def on_settings():
             dlg = SettingsDialog(db, config, window)
             dlg.exec()
@@ -97,6 +110,7 @@ def main():
         tray = TrayIcon(icon_path, main_window=window)
         tray.add_action("显示主窗口", window.show_and_focus_search)
         tray.add_action("锁定", on_lock)
+        tray.add_action("检查更新", on_check_update)
         tray.add_separator()
         tray.add_action("设置", on_settings)
         tray.add_separator()
