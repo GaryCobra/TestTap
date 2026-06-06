@@ -189,7 +189,7 @@ Program.main()
   ├─ HotkeyEventFilter      全局热键
   │
   └─ MainWindow             主窗口
-       ├─ Sidebar           项目列表（左 200px）
+       ├─ Sidebar           项目列表（左 200px，QListWidget 扁平列表，右键重命名/删除）
        ├─ SearchBar         搜索框（顶部）
        ├─ EnvTabs           环境切换（测试/生产）
        ├─ TypeList          类型筛选（左 120px）
@@ -220,6 +220,7 @@ SearchBar.textChanged
 | 发送方 | 信号 | 接收方 | 响应 |
 |--------|------|--------|------|
 | Sidebar | `project_selected(Project\|None)` | MainWindow | `_refresh()` 重新加载条目 |
+| Sidebar | `project_deleted` | MainWindow | `_refresh()` 刷新列表 |
 | TypeList | `type_selected(type_id)` | MainWindow | `_refresh()` 按类型过滤 |
 | EnvTabs | `currentChanged` | MainWindow | `_refresh()` 按环境过滤 |
 | SearchBar | `textChanged` | MainWindow | 300ms 防抖后 `_refresh()` |
@@ -234,8 +235,8 @@ SearchBar.textChanged
 ├──────────┬──────────────────────────────────────────────────┤
 │          │  🔍 搜索...           [🔒隐藏] [+ 新增条目]     │
 │          ├──────────────────────────────────────────────────┤
-│ 项目列表 │  [测试] [生产]                                   │
-│          ├──────────┬───────────────────────────────────────┤
+│          │  [测试] [生产]                                   │
+│ 项目列表 ├──────────┬───────────────────────────────────────┤
 │  📁 全部 │ 全部类型  │   标识名  │ 内容  │ 项目  │ 备注     │
 │  📁 项目A │ 👤 账号   │──────────┼───────┼───────┼─────────│
 │  📁 项目B │ 🔗 地址   │ test01   │ ●●●● │ 项目A │         │
@@ -253,6 +254,7 @@ SearchBar.textChanged
 
 | 操作 | 行为 |
 |------|------|
+| 右键项目 | 菜单：重命名 / 删除 |
 | 双击 URL 单元格 | 默认浏览器打开 |
 | 右键表格行 | 菜单：编辑 / 删除 / 复制标识名 / 复制内容 |
 | Ctrl+F | 聚焦搜索框 |
